@@ -1,0 +1,30 @@
+{
+  "database": {
+    "rules": "firebase/chat-rules.json"
+  },
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "vercel.json",
+      "**/.*",
+      "**/node_modules/**",
+      "api/**",
+      "apps-script/**",
+      "firebase/**",
+      "*.md",
+      "package*.json"
+    ],
+    "headers": [
+      {
+        "source": "/service-worker.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ]
+  }
+}
