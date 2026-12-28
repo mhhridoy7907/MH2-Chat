@@ -21,4 +21,3 @@ MH2 Chat is a modern communication application designed to provide fast, secure,
 - Firebase Authentication
 - Firebase Realtime Database
 - Firebase Storage
-
